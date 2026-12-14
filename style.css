@@ -1,0 +1,5 @@
+.todo-card { max-width: 620px; background: #fff; padding: 2rem; border-radius: 1rem; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+body { background: #f4f6fb; }
+.task-text.completed { text-decoration: line-through; color: #777; }
+.task-row { display: flex; align-items: center; gap: .75rem; }
+.task-row .task-text { flex: 1; overflow-wrap: anywhere; }
