@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <main class="container py-5">
+    <div class="todo-card mx-auto">
+      <h1 class="h2 mb-2">My To-Do List</h1>
+      <p class="text-secondary">Organize your daily tasks.</p>
+      <form id="task-form" class="d-flex gap-2 mb-3">
+        <input id="task-input" class="form-control" type="text" placeholder="Enter a task" aria-label="New task">
+        <button class="btn btn-primary" type="submit">Add</button>
+      </form>
+      <input id="search-input" class="form-control mb-3" type="search" placeholder="Search tasks..." aria-label="Search tasks">
+      <p id="message" class="small text-danger" role="status"></p>
+      <ul id="task-list" class="list-group"></ul>
+      <p id="empty-state" class="text-secondary text-center mt-3">No tasks yet. Add your first task!</p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
